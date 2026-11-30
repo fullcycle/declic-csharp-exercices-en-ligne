@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Déclic C# — Exercices",
+  "short_name": "C# Exercices",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#3155d9",
+  "background_color": "#f7f5ee",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
